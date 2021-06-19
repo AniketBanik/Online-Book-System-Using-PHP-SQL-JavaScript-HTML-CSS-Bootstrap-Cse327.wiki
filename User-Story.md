@@ -1,6 +1,6 @@
 
 
-User Story
+# User Story
 
    1) Story name: “User Registration” As a: User Done by: I want: User must provide Name, Password, and Phone Number. So that: An user can access the website then the user should be able to register into the system. Acceptance Criteria: a) Open the website b) Enter all the information c) Click on register d) Email not match with registration, show error: Please provide a valid email e) Any field left blank, show error: All the fields must be filled up f) User type not selected, default type will be student. g) ) Password is less than 6 digits, show error: Password must include at least 6 digits.
 
